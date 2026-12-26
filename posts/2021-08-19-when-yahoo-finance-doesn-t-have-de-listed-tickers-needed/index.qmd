@@ -202,6 +202,6 @@ prices_source_table()</code></pre>
 </div>
 <div id="conclusion" class="section level1">
 <h1>Conclusion</h1>
-<p>In the end, our return data is still likely not perfect, but is pretty comprehensive, and certainly the data visualization reflected in our <a href="https://luceyda.shinyapps.io/redflagapp/">Red Flag App</a> should be close to an unbiased reflection. Most of the four million stock returns we collected did not cost an unreasonable amount (as long as not used for commercial purposes). In our next post, we will explore the life and death of companies since 1986 using some of the data we collected in this project.</p>
+<p>In the end, our return data is still likely not perfect, but is pretty comprehensive, and certainly the data visualization reflected in our <a href="https://davidlucey-redflagapp.share.connect.posit.cloud/">Red Flag App</a> should be close to an unbiased reflection. Most of the four million stock returns we collected did not cost an unreasonable amount (as long as not used for commercial purposes). In our next post, we will explore the life and death of companies since 1986 using some of the data we collected in this project.</p>
 </div>
 ```
