@@ -19,6 +19,8 @@ website:
     left:
       - text: "Posts"
         href: index.qmd
+      - text: "Apps"
+        href: apps.qmd
     right:
       - text: "About"
         href: about.qmd
