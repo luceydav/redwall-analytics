@@ -27,7 +27,7 @@ aliases:
 <div id="shiny-app-of-connecticut-municipal-vulnerability-scores-from-2004-2017" class="section level1">
 <h1>Shiny App of Connecticut Municipal Vulnerability Scores from 2004-2017</h1>
 <p>The default in the app below is set for Bridgeport (shown in red) along with the trajectory for 115 other Connecticut municipalities. Using the app pull down at the top, it is possible to change the city name (shown in red) to see its scores relative to the rest of the State. The table tab can also be used to see the actual data for that town by year.</p>
-<iframe width="900" height="900" scrolling="no" frameborder="yes" src="https://luceyda.shinyapps.io/yankee_shiny/">
+<iframe width="900" height="900" scrolling="no" frameborder="yes" src="https://davidlucey-yankee-shiny.share.connect.posit.cloud/">
 </iframe>
 <p>While the aggregate scores for most towns bottomed out around 2009 with the economic cycle helped by unemployment and home prices, the more significant LTO Score continues to tail off as liabilities grow for many. It is also important to mention that OPEB liabilities were only included starting in 2009, the first year those tables were included in the OPM website. Because we did not adjust for prior years, LTO and Total Scores will be biased higher in the earlier years so the trajectory of the recovery will appear less pronounced than it likely is.</p>
 </div>

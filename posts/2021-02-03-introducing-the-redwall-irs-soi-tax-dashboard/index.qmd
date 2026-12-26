@@ -12,7 +12,7 @@ aliases:
 <script src="index_files/header-attrs/header-attrs.js"></script>
 
 
-<p><a href="https://luceyda.shinyapps.io/irs_dash/"><img src="/img/irs_dash.png" alt="IRS Tax Dashboard Summary" /></a></p>
+<p><a href="https://davidlucey-irsapp.share.connect.posit.cloud/"><img src="/img/irs_dash.png" alt="IRS Tax Dashboard Summary" /></a></p>
 <div id="introduction" class="section level1">
 <h1>Introduction</h1>
 <p>The <a href="https://www.irs.gov/statistics/soi-tax-stats-individual-income-tax-statistics-zip-code-data-soi">IRS SOI Tax Statistics</a> is a fabulous seemingly undiscovered data set, which should be frequently referenced in any discussion about income and taxes. We often see median income represented by Census data, but have always been skeptical that most people know their exact income in any given year or would report it according to a uniform definition if asked by a census taker. This data set aggregates elements of all 1040 filings by zip code across six income levels, with Adjusted Gross Income (AGI), sources of income, credits and deductions with both amounts and counts. It seems to reflect a much more robust measure of earnings, although a slightly less granular format than the census tracts. As is typical in almost every open public data we have worked with, formats, variables and groupings change from year to year, so accessing a clean long-term time series was a painful proposition.</p>
@@ -53,7 +53,7 @@ aliases:
 </div>
 <div id="assessing-the-app" class="section level1">
 <h1>Assessing the App</h1>
-<p>At about 110MB and almost 1.7 million rows, this app is large, and may have a broader audience than some of our previous ones (<a href="https://luceyda.shinyapps.io/ct_real_assess/">Connecticut Property Selling Prices vs Assessment Values over Three Revaluation Cycles</a> and <a href="https://luceyda.shinyapps.io/yankee_shiny/">Risk Score History of Selected CT Town</a>, so we are not sure how long our server time on Shinyapps.io will last at our account level and advise patience if it takes a moment to load. We intend to add more fields and visual analyses, and to expand the functionality, so have to explore the options for cost effective hosting, since this is personal project. If the app runs out of server time, there is always the option to use <code>{irs.soi}</code> to download the and clean the data, and then run the app locally with <code>{irsApp}</code> (as described above).</p>
+<p>At about 110MB and almost 1.7 million rows, this app is large, and may have a broader audience than some of our previous ones (<a href="https://davidlucey-ct-real-assess.share.connect.posit.cloud/">Connecticut Property Selling Prices vs Assessment Values over Three Revaluation Cycles</a> and <a href="https://davidlucey-yankee-shiny.share.connect.posit.cloud/">Risk Score History of Selected CT Town</a>, so we are not sure how long our server time on Shinyapps.io will last at our account level and advise patience if it takes a moment to load. We intend to add more fields and visual analyses, and to expand the functionality, so have to explore the options for cost effective hosting, since this is personal project. If the app runs out of server time, there is always the option to use <code>{irs.soi}</code> to download the and clean the data, and then run the app locally with <code>{irsApp}</code> (as described above).</p>
 </div>
 <div id="observations" class="section level1">
 <h1>Observations</h1>
