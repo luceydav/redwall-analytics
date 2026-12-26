@@ -1,0 +1,36 @@
+---
+title: "Apps"
+toc: false
+---
+
+Interactive Shiny apps built alongside Redwall Analytics posts, hosted on [Posit Connect Cloud](https://connect.posit.cloud). Each app may take a few seconds to wake up on first load.
+
+## Red Flag Explorer
+
+Twenty years of accounting "red flags" from New Constructs data across about 145,000 annual and quarterly filings, with subsequent returns relative to the Vanguard Total Market Index.
+
+[Open the app](https://connect.posit.cloud/davidlucey/content/01a2ad7e-1ef8-07ac-ba01-0280fa1c45ad) · [Read the post](posts/2021-07-23-introducing-the-redwall-red-flag-analyzer-with-new-constructs-data/index.qmd)
+
+## NYED Data Explorer
+
+Fifteen years of New York State education data comparing charter and district school results.
+
+[Open the app](https://connect.posit.cloud/davidlucey/content/01a2b239-afa5-e2e7-58cb-7a1886d0a601) · [Read the post](posts/2023-02-22-nyed-data-explorer-shows-15-years-of-charter-school-success/index.qmd)
+
+## IRS Tax Dashboard
+
+IRS Statistics of Income data by state and county.
+
+[Open the app](https://connect.posit.cloud/davidlucey/content/01a2b23f-438b-f7d3-66db-350dc7d228b6) · [Read the post](posts/2021-02-03-introducing-the-redwall-irs-soi-tax-dashboard/index.qmd)
+
+## Connecticut Selling Prices vs. Assessments
+
+Connecticut property selling prices compared with assessed values by town over four revaluation cycles.
+
+[Open the app](https://connect.posit.cloud/davidlucey/content/01a2b234-7a0e-c494-5032-f9c591a0f758) · [Read the post](posts/2020-07-22-using-drake-for-etl-to-build-shiny-app-for-900k-ct-real-estate-sales/index.qmd)
+
+## Yankee Institute Risk Score
+
+A replication of the Yankee Institute's Connecticut municipal fiscal risk score over time.
+
+[Open the app](https://connect.posit.cloud/davidlucey/content/01a2adce-ade6-bdc6-f191-05a3c3d377e9) · [Read the post](posts/2019-10-12-replicating-yankee-institute-risk-score-over-9-years/index.qmd)
