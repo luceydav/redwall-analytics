@@ -13,6 +13,7 @@ website:
   favicon: static/images/redwall.png
   description: "Data analysis and interactive apps by David Lucey."
   image: static/images/redwall.png
+  google-analytics: "G-HRGZ5X9X20"
   open-graph: true
   twitter-card: true
 
