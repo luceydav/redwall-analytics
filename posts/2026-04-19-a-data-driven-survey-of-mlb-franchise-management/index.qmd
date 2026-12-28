@@ -1,4 +1,5 @@
 ---
+description: "A data-driven look at how Major League Baseball franchises are managed."
 title: "A Data-Driven Survey of MLB Franchise Management"
 subtitle: "A search for factors leading to playoff success"
 author: DAVID LUCEY

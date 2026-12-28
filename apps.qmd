@@ -1,4 +1,5 @@
 ---
+description: "Interactive Shiny apps on accounting red flags, schools, income taxes, real estate and town finances."
 title: "Apps"
 toc: false
 ---

@@ -1,4 +1,5 @@
 ---
+description: "Visualizing vehicle fuel economy data with plotnine in Python."
 title: Visualizing Big MT Cars with Python plotnine-Part 2
 author: David Lucey
 date: "2020-05-12"

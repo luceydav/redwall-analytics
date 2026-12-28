@@ -1,4 +1,5 @@
 ---
+description: "Three decades of local Connecticut weather and air quality data explored in R."
 title: Exploring 30 years of local CT weather history with R
 author: David Lucey
 date: "2020-09-22"

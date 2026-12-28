@@ -1,4 +1,5 @@
 ---
+description: "Comparing research and development spending across 700 US-listed drug companies using XBRL."
 title: Tracking R&D spending by 700 Listed US Pharma Companies - Part 2
 author: David Lucey
 date: "2020-02-18"

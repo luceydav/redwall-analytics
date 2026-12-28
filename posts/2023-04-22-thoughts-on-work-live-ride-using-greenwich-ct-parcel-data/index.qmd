@@ -1,4 +1,5 @@
 ---
+description: "Testing the Work-Live-Ride housing proposal against 360,000 Fairfield County parcels."
 title: Amateur Urbanist Critique of Work-Live-Ride using 360k Fairfield County Parcels
 author: DAVID LUCEY
 date: "2025-01-16"

@@ -1,4 +1,5 @@
 ---
+description: "About David Lucey and Redwall Analytics."
 title: "About"
 ---
 

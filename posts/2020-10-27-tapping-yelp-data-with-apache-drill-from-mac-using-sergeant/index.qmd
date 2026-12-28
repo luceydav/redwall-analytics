@@ -1,4 +1,5 @@
 ---
+description: "Querying Yelp data locally with Apache Drill and the sergeant package."
 title: Tapping Yelp data with Apache Drill from Mac using {sergeant}
 author: David Lucey
 date: "2020-10-27"

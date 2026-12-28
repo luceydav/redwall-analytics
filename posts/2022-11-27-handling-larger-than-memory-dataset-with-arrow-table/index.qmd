@@ -1,4 +1,5 @@
 ---
+description: "Working with larger-than-memory data using arrow and duckdb."
 title: Handling larger than memory data with {arrow} and {duckdb}
 author: David Lucey
 date: "2022-11-27"

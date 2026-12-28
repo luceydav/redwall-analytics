@@ -1,10 +1,12 @@
 ---
+description: "An interactive dashboard of IRS income and tax data by ZIP code."
 title: 'Introducing the Redwall IRS SOI Tax Dashboard'
 author: David Lucey
 date: "2021-02-03"
 categories: ["Nutmeg Project", "R"]
 tags: ["connecticut", "shiny", "dataviz", "income"]
 aliases:
+  - "/2021/08/06/introducing-the-redwall-irs-soi-tax-dashboard/"
   - "/2021/02/03/introducing-the-redwall-irs-soi-tax-dashboard/"
 ---
 

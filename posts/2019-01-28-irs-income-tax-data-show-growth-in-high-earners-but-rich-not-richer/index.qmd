@@ -1,4 +1,5 @@
 ---
+description: "Twelve years of IRS data comparing Connecticut income brackets with the rest of the US."
 title: IRS Data Shows Growth in Number not Income of Highest Earners since 2005
 author: David Lucey
 date: "2019-01-28"

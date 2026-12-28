@@ -1,4 +1,5 @@
 ---
+description: "Setting up SQL access to XBRL financial statement data with secdatabase.com."
 title: "Learning SQL and Exploring XBRL with secdatabase.com - Part 1"
 author: "David Lucey"
 date: "2020-09-10"

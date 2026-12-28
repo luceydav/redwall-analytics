@@ -1,4 +1,5 @@
 ---
+description: "Data analysis in R on finance, real estate, education and government, by David Lucey."
 title: "Posts"
 listing:
   contents: posts
@@ -8,7 +9,7 @@ listing:
   sort-ui: false
   filter-ui: false
   feed: true
-  fields: [date, title]
+  fields: [date, title, description]
 page-layout: article
 title-block-banner: false
 ---

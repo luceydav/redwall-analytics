@@ -1,10 +1,12 @@
 ---
+description: "Combining tabulizer and pdftools to extract data from many similar PDFs."
 title: Tabulizer and pdftools Together as Super-powers - Part 2
 author: David Lucey
 date: "2020-04-06"
 categories: ["R", "Code-Oriented"]
 tags: ["pdf", "pdftools", "tabulizer", "XBRL"]
 aliases:
+  - "/2020/04/06/tabulizer-and-pdftools-togeteher-as-super-powers-part-2/"
   - "/2020/04/06/tabulizer-and-pdftools-together-as-super-powers-part-2/"
 ---
 

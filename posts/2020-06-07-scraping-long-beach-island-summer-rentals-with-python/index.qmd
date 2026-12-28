@@ -1,4 +1,5 @@
 ---
+description: "Using Python to gather and monitor summer rental listings on Long Beach Island."
 title: Scraping Long Beach Island Summer Rentals with Python
 author: David Lucey
 date: "2020-06-07"

@@ -1,4 +1,5 @@
 ---
+description: "Loading a damaged 7GB CSV with data.table fread and command line tools."
 title: Loading a large, messy csv using data.table fread with cli tools
 author: R package build
 date: "2022-04-21"

@@ -1,4 +1,5 @@
 ---
+description: "How pension and retiree health liabilities have changed in Connecticut towns."
 title: Connecticut City Unfunded Pension and OPEB Liabilities Over Time
 author: David Lucey
 date: "2019-10-11"

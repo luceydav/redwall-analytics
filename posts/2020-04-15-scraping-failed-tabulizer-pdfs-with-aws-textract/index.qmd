@@ -1,4 +1,5 @@
 ---
+description: "Using AWS Textract on the PDF pages that tabulizer could not read."
 title: Scraping Failed Tabulizer PDFs with AWS Textract - Part 4
 author: David Lucey
 date: "2020-04-14"

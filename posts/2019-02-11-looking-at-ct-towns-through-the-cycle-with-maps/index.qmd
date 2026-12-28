@@ -1,4 +1,5 @@
 ---
+description: "Animated maps of town finances across all of Connecticut through an economic cycle."
 title: A Through the Cycle Geo-Spatial Analysis of CT Town Finances
 author: David Lucey
 date: "2019-02-11"
@@ -43,7 +44,7 @@ Figure 1: Connecticut Towns Names and Attributes by Population in 2016
 <div id="the-western-and-southern-parts-of-state-led-local-real-estate-tax-increases" class="section level1">
 <h1>The Western and Southern Parts of State Led Local Real Estate Tax Increases</h1>
 <p>In a later post, we will do a similar analysis based on income and income taxes for the towns, but higher local taxes (mostly real estate) as shown in Figure <a href="#fig:taxes">2</a> probably couldn’t be sustained without higher earnings. We did note in <a href="https://redwallanalytics.com/2019/01/09/analysis-of-connecticut-tax-load-by-income-bracket/">Analysis of Connecticut Tax Load by Income Bracket and Type</a> that incomes of two middle brackets have appeared to trail rising tax rates since 2009. Back in 2001, most towns collected taxes less than $2,000 annually, but by 2017, only a handful were still in that range (mostly in the Eastern part of the state). Both the growth trajectory and absolute level of taxes seems to be higher in West. As we will see below, education spending has grown rapidly in that region, and this is the likely driver of higher taxes.</p>
-<img src="/post/2019-02-11-looking-at-ct-towns-through-the-cycle-with-maps_files/figure-html/taxes.gif" alt="Taxes are Higher In Western Connecticut to Pay for Higher Education Spending" width="750px" />
+<p><em>This animation is no longer available.</em></p>
 <p class="caption">
 Figure 2: Taxes are Higher In Western Connecticut to Pay for Higher Education Spending
 </p>

@@ -1,10 +1,12 @@
 ---
+description: "Municipal fiscal indicators for Fairfield County towns since 2001, from Connecticut open data."
 title: Reviewing Fairfield County Municipal Fiscal Indicators Since 2001
 author: David Lucey
 date: "2018-12-26"
 categories: ["R", "Nutmeg Project"]
 tags: ["connecticut", "dataviz", "pension", "opeb"]
 aliases:
+  - "/2018/12/26/fairfield-county-town-level-spending-and-liabilities-gallop-since-2008/"
   - "/2018/12/26/fairfield-county-town-level-spending-and-liabilities-gallop-since-2001/"
 ---
 

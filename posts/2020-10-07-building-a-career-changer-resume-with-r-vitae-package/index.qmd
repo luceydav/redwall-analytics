@@ -1,4 +1,5 @@
 ---
+description: "Building a career-change resume in R with the vitae package."
 title: Building a career changer resume with R {vitae} package
 author: David Lucey
 date: "2020-10-07"

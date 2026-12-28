@@ -1,4 +1,5 @@
 ---
+description: "How total federal, state and local taxes fall across income brackets in Connecticut."
 title: Analysis of Connecticut Tax Load by Income Bracket
 author: David Lucey
 date: "2019-01-09"

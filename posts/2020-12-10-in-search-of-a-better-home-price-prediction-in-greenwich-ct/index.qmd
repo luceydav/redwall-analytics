@@ -1,4 +1,5 @@
 ---
+description: "Modeling home prices in Greenwich, Connecticut, part 1."
 title: In Search of a Better Home Price Prediction in Greenwich, CT - Part 1
 author: David Lucey
 date: "2020-12-10"

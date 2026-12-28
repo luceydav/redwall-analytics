@@ -1,4 +1,5 @@
 ---
+description: "Pulling XBRL financial statement data from SEC EDGAR into R."
 title: A Walk Though of Accessing Financial Statements with XBRL in R - Part 1
 author: David Lucey
 date: "2020-02-18"
