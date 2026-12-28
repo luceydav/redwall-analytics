@@ -1,4 +1,5 @@
 ---
+description: "Querying the Government Finance Database to show how R skills carry over to SQL."
 title: Using Census of Govts to Show that if You Know R, You Know SQL
 author: David Lucey
 date: "2021-03-06"

@@ -1,4 +1,5 @@
 ---
+description: "The structure of XBRL data from 2010 to 2020, explored with SQL."
 title: Finding the Dimensions of `secdatabase.com` from 2010-2020 - Part 2
 author: David Lucey
 date: "2020-10-12"

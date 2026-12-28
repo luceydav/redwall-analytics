@@ -1,4 +1,5 @@
 ---
+description: "Measuring the accuracy of PDF table extraction across Massachusetts municipal reports."
 title: Evaluating Mass Muni CAFR Tabulizer Results - Part 3
 author: David Lucey
 date: "2020-04-14"

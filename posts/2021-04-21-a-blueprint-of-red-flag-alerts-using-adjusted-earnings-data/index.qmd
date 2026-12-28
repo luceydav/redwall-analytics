@@ -1,4 +1,5 @@
 ---
+description: "A plan for screening financial statements for accounting red flags."
 title: A Blueprint of "Red Flag" alerts Using Adjusted Earnings Data
 author: David Lucey
 date: "2021-04-21"

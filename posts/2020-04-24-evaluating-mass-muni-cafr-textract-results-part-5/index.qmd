@@ -1,4 +1,5 @@
 ---
+description: "Evaluating AWS Textract results on municipal financial report PDFs."
 title: Evaluating Mass Muni CAFR Textract Results - Part 5
 author: David Lucey
 date: "2020-04-24"

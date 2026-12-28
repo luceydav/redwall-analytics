@@ -1,4 +1,5 @@
 ---
+description: "IRS ZIP code data on income inequality and the federal taxes Connecticut residents pay."
 title: IRS Data shows Connecticut Taxpayers Also Pay Higher Federal Taxes
 author: David Lucey
 date: "2019-03-07"

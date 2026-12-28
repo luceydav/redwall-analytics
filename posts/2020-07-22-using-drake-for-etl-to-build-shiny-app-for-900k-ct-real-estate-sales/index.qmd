@@ -1,4 +1,5 @@
 ---
+description: "A drake ETL pipeline and Shiny app covering 900,000 Connecticut real estate sales."
 title: Using drake for ETL and building Shiny app for 900k CT real estate sales
 author: David Lucey
 date: "2020-07-22"

@@ -1,4 +1,5 @@
 ---
+description: "How often listed companies have disappeared from the US stock market since 1986."
 title: Exploring Stock Market Listing Mortality since 1986
 author: David Lucey
 date: "2021-08-29"

@@ -1,4 +1,5 @@
 ---
+description: "Replicating a municipal fiscal risk score for Connecticut towns and tracking it over time."
 title: "Replicating Yankee Institute Risk Score Over 15 Years"
 author: "David Lucey"
 date: "2019-10-12"

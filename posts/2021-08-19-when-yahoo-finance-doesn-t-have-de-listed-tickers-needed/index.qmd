@@ -1,4 +1,5 @@
 ---
+description: "Recovering return data for de-listed companies that Yahoo Finance no longer covers."
 title: When Yahoo Finance doesn't have de-listed tickers needed
 author: David Lucey
 date: "2021-08-19"

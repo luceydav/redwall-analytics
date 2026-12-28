@@ -11,7 +11,10 @@ website:
   title: "Redwall Analytics"
   site-url: "https://redwallanalytics.com"
   favicon: static/images/redwall.png
-  google-analytics: "UA-177379740-1"
+  description: "Data analysis and interactive apps by David Lucey."
+  image: static/images/redwall.png
+  open-graph: true
+  twitter-card: true
 
   navbar:
     logo: static/images/redwall.png

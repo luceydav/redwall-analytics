@@ -1,4 +1,5 @@
 ---
+description: "Comparing test results for a high-performing Stamford charter school with its district."
 title: How Does Stamford Charter School for Excellence do it?
 author: David Lucey
 date: "2019-11-02"

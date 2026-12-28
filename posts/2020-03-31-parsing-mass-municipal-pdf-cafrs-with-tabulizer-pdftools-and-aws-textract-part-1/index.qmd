@@ -1,4 +1,5 @@
 ---
+description: "Extracting tables from Massachusetts municipal financial report PDFs, part 1."
 title: Parsing Mass Municipal PDF CAFRs with Tabulizer, pdftools and AWS Textract
   - Part 1
 author: David Lucey
